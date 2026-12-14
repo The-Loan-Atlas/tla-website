@@ -649,6 +649,27 @@ $tla_active      = '';
       margin: 0;
     }
 
+    /* Main-deal button — gold pill after the countdown; the whole bar links to checkout. */
+    .apm-bar__btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 11px 20px; border-radius: 999px;
+      background: linear-gradient(135deg, #c9961c 0%, #eac25a 50%, #ffd56c 100%);
+      color: #021c36; font-family: var(--font-display); font-weight: 800;
+      font-size: 0.9375rem; white-space: nowrap;
+      box-shadow: 0 6px 18px rgba(201, 150, 28, 0.35);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .apm-bar__btn svg { width: 16px; height: 16px; }
+    .apm-bar__link:hover .apm-bar__btn { transform: translateY(-1px); box-shadow: 0 10px 24px rgba(201, 150, 28, 0.45); }
+    @media (prefers-reduced-motion: reduce) {
+      .apm-bar__btn { transition: none; }
+      .apm-bar__link:hover .apm-bar__btn { transform: none; }
+    }
+    @media (max-width: 1100px) { .apm-bar__btn { padding: 9px 16px; font-size: 0.875rem; } }
+    @media (max-width: 640px) {
+      .apm-bar__btn { order: 3; flex-basis: 100%; justify-content: center; padding: 8px 14px; font-size: 0.8125rem; }
+    }
+
     /* ══════════════════════════════════════════════════════════════════════════
        ALT OFFER BAR — for people who already have Highway Home Report.
        First thing inside <main> so it lands flush under the sticky .apm-bar
@@ -690,7 +711,7 @@ $tla_active      = '';
 
   <!-- ── Sticky offer bar ─────────────────────────────────────────────────────── -->
   <div class="apm-bar">
-    <a class="apm-bar__link" href="#offer" aria-label="Combined event pricing — The Loan Atlas plus Highway Home Report, $269/mo (regularly $518/mo). Ends Friday, December 18th at midnight Pacific.">
+    <a class="apm-bar__link" href="https://members.theloanatlas.com/checkouts/premium-membership-home-report/" aria-label="Get started at $269 a month — combined event pricing — The Loan Atlas plus Highway Home Report, $269/mo (regularly $518/mo). Ends Friday, December 18th at midnight Pacific.">
       <div class="apm-bar__strip">
         <div class="apm-bar__strip-in">
           <span class="apm-bar__label">Bundle The Loan Atlas + Home Report and Save</span>
@@ -714,6 +735,7 @@ $tla_active      = '';
             <span class="apm-bar__cd-u"><b data-u="m">&ndash;</b><i>Min</i></span>
             <span class="apm-bar__cd-u"><b data-u="s">&ndash;</b><i>Sec</i></span>
           </div>
+          <span class="apm-bar__btn">Get Started at $269<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
         </div>
       </div>
     </a>
