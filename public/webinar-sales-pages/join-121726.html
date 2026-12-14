@@ -370,17 +370,12 @@
       overflow: hidden;
       text-align: center;
     }
-    /* TEMP placeholder until the 2027 Planning Kit GHL form arrives. */
-    .dl-formcard__ph {
+    .dl-formcard__embed { min-height: 492px; display: flex; }
+    .dl-formcard__embed iframe {
+      display: block;
+      width: 100%;
       min-height: 492px;
-      display: grid;
-      place-items: center;
-      border: 2px dashed #c7d1db;
-      border-radius: var(--radius-xl);
-      background: #f7f9fb;
-      font-family: var(--font-body);
-      font-size: 0.9375rem;
-      color: #6b7686;
+      border: none;
     }
 
     /* ══════════════════════════════════════════════════════════════════════════
@@ -745,9 +740,29 @@
 
           <!-- RIGHT: GHL LeadConnector form card -->
           <div class="dl-formcard">
-            <!-- TODO: GHL form for the 2027 Planning Kit goes here (the MBS 11/19 form was removed).
-                 When it's added, also restore the form_embed.js script at the bottom of the page. -->
-            <div class="dl-formcard__ph">Form coming</div>
+            <!-- GHL form: EVENT 12.17.26 Non Member Business Planning - 2027 Plan LM.
+                 form_embed.js is loaded at the bottom of the page. -->
+            <div class="dl-formcard__embed">
+            <iframe
+              src="https://api.leadconnectorhq.com/widget/form/PSroZ5V2PxBHOrcDJBzR"
+              style="width:100%;height:100%;border:none;border-radius:0px"
+              id="inline-PSroZ5V2PxBHOrcDJBzR"
+              data-layout="{'id':'INLINE'}"
+              data-trigger-type="alwaysShow"
+              data-trigger-value=""
+              data-activation-type="alwaysActivated"
+              data-activation-value=""
+              data-deactivation-type="neverDeactivate"
+              data-deactivation-value=""
+              data-form-name="EVENT: 12.17.26 Non Member Business Planning - 2027 Plan LM"
+              data-height="492"
+              data-layout-iframe-id="inline-PSroZ5V2PxBHOrcDJBzR"
+              data-form-id="PSroZ5V2PxBHOrcDJBzR"
+              data-cookie-consent="true"
+              data-cookie-consent-provider="auto"
+              title="EVENT: 12.17.26 Non Member Business Planning - 2027 Plan LM">
+            </iframe>
+            </div>
           </div>
 
         </div>
@@ -784,8 +799,7 @@
 
           <div class="evp-deal">
             <div class="naq-plan__cta">
-              <!-- TODO: checkout URL for this event's $249/mo · $2,490/yr offer. -->
-              <a class="btn btn--gold btn--lg" href="#CHECKOUT-URL-PLACEHOLDER">Start Your Transformation</a>
+              <a class="btn btn--gold btn--lg" href="https://members.theloanatlas.com/checkouts/premium-membership-checkout-2027-business-planning/">Start Your Transformation</a>
             </div>
             <p class="evp-valid">Event pricing valid through Monday, December&nbsp;21st</p>
             <p class="evp-new">Offer available to new members only</p>
@@ -848,6 +862,7 @@
   </script>
   <script src="../js/nav.js"></script>
   <script src="../js/animations.js" defer></script>
+  <script src="https://link.msgsndr.com/js/form_embed.js"></script>
 </body>
 
 </html>
