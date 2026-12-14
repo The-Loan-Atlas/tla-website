@@ -616,6 +616,7 @@ $tla_active      = '';
     }
     .rp-replay__frame wistia-player { display: block; }
     .rp-replay__video { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
+    .rp-replay__img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
     .rp-replay__soon {
       aspect-ratio: 16 / 9;
       display: flex;
@@ -894,13 +895,9 @@ $tla_active      = '';
           <h2 id="rp-title" class="rp-replay__title">2027 Business Planning, Part 1</h2>
         </div>
         <div class="rp-replay__frame">
-          <iframe class="rp-replay__video"
-            src="https://www.youtube.com/embed/8_r6k6BRixg?rel=0"
-            title="2027 Business Planning, Part 1 — Webinar Replay"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen></iframe>
+          <!-- TEMP: image stands in until the Part 1 replay video is ready.
+               To restore: swap this <img> for the YouTube iframe (.rp-replay__video). -->
+          <img class="rp-replay__img" src="https://www.theloanatlas.com/wp-content/uploads/2026/12/12.15.26-Highway-TLA-Business-Planning-Replay.png" alt="2027 Business Planning Part 1 replay with Tim Braheem and Josh Mettle &mdash; replay coming soon" loading="lazy" />
         </div>
       </div>
     </section>
