@@ -892,12 +892,12 @@ $tla_active      = '';
       <div class="container">
         <div class="rp-replay__head">
           <span class="rp-replay__eyebrow">Webinar Replay</span>
-          <h2 id="rp-title" class="rp-replay__title">2027 Business Planning, Part 1</h2>
+          <h2 id="rp-title" class="rp-replay__title">2027 Business Planning Part I</h2>
         </div>
         <div class="rp-replay__frame">
           <!-- TEMP: image stands in until the Part 1 replay video is ready.
                To restore: swap this <img> for the YouTube iframe (.rp-replay__video). -->
-          <img class="rp-replay__img" src="https://www.theloanatlas.com/wp-content/uploads/2026/12/12.15.26-Highway-TLA-Business-Planning-Replay.png" alt="2027 Business Planning Part 1 replay with Tim Braheem and Josh Mettle &mdash; replay coming soon" loading="lazy" />
+          <img class="rp-replay__img" src="https://www.theloanatlas.com/wp-content/uploads/2026/12/12.15.26-Highway-TLA-Business-Planning-Replay-Fixed-1-1.png" alt="2027 Business Planning Part I replay with Tim Braheem and Josh Mettle &mdash; replay coming soon" loading="lazy" />
         </div>
       </div>
     </section>
