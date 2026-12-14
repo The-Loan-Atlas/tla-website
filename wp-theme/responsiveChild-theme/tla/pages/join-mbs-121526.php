@@ -355,17 +355,12 @@ $tla_active      = '';
       overflow: hidden;
       text-align: center;
     }
-    /* TEMP placeholder until the 2027 Planning Kit GHL form arrives. */
-    .dl-formcard__ph {
+    .dl-formcard__embed { min-height: 492px; display: flex; }
+    .dl-formcard__embed iframe {
+      display: block;
+      width: 100%;
       min-height: 492px;
-      display: grid;
-      place-items: center;
-      border: 2px dashed #c7d1db;
-      border-radius: var(--radius-xl);
-      background: #f7f9fb;
-      font-family: var(--font-body);
-      font-size: 0.9375rem;
-      color: #6b7686;
+      border: none;
     }
 
     /* ══════════════════════════════════════════════════════════════════════════
@@ -729,9 +724,29 @@ $tla_active      = '';
 
           <!-- RIGHT: GHL LeadConnector form card -->
           <div class="dl-formcard">
-            <!-- TODO: GHL form for the 2027 Planning Kit goes here (the MBS 11/19 form was removed).
-                 When it's added, also restore the form_embed.js script at the bottom of the page. -->
-            <div class="dl-formcard__ph">Form coming</div>
+            <!-- GHL form: EVENT 12.15.26 MBS Business Planning Part 1 - 2027 Plan LM.
+                 form_embed.js is loaded at the bottom of the page. -->
+            <div class="dl-formcard__embed">
+            <iframe
+              src="https://api.leadconnectorhq.com/widget/form/SLpRIuHFC3wPIan2vnh9"
+              style="width:100%;height:100%;border:none;border-radius:0px"
+              id="inline-SLpRIuHFC3wPIan2vnh9"
+              data-layout="{'id':'INLINE'}"
+              data-trigger-type="alwaysShow"
+              data-trigger-value=""
+              data-activation-type="alwaysActivated"
+              data-activation-value=""
+              data-deactivation-type="neverDeactivate"
+              data-deactivation-value=""
+              data-form-name="EVENT: 12.15.26 MBS Business Planning Part 1 - 2027 Plan LM"
+              data-height="492"
+              data-layout-iframe-id="inline-SLpRIuHFC3wPIan2vnh9"
+              data-form-id="SLpRIuHFC3wPIan2vnh9"
+              data-cookie-consent="true"
+              data-cookie-consent-provider="auto"
+              title="EVENT: 12.15.26 MBS Business Planning Part 1 - 2027 Plan LM">
+            </iframe>
+            </div>
           </div>
 
         </div>
@@ -836,3 +851,4 @@ $tla_active      = '';
       timer = setInterval(tick, 1000);
     })();
   </script>
+  <script src="https://link.msgsndr.com/js/form_embed.js"></script>
