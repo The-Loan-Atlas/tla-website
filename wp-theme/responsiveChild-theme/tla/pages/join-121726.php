@@ -799,19 +799,14 @@ $tla_active      = '';
           <h2 id="rp-title" class="rp-replay__title">2027 Business Planning</h2>
         </div>
         <div class="rp-replay__frame">
-          <!-- REPLAY VIDEO — the image below stands in until the YouTube link arrives.
-               To go live: replace YOUTUBE_VIDEO_ID in the iframe with the video's ID
-               (the part after "watch?v=" or "youtu.be/"), un-comment the iframe,
-               and delete the <img> line.
+          <!-- 12/17 replay (YouTube Rh8orgVJCfw). -->
           <iframe class="rp-replay__video"
-            src="https://www.youtube.com/embed/YOUTUBE_VIDEO_ID?rel=0"
+            src="https://www.youtube.com/embed/Rh8orgVJCfw?rel=0"
             title="2027 Business Planning &mdash; Webinar Replay"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             referrerpolicy="strict-origin-when-cross-origin"
             allowfullscreen></iframe>
-          -->
-          <img class="rp-replay__img" src="https://www.theloanatlas.com/wp-content/uploads/2026/12/12.15.26-Highway-TLA-Business-Planning-Replay-Fixed-1-1.png" alt="2027 Business Planning replay with Tim Braheem and Josh Mettle &mdash; replay coming soon" loading="lazy" />
         </div>
       </div>
     </section>
